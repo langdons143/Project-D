@@ -4,12 +4,12 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - WhatIsGround
+  - whatIsGround
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - WhatIsGround
+  - whatIsGround
   - Water
   - UI
   - 
