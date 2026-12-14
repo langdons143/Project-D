@@ -6,7 +6,31 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/0MainMenu.unity
+    guid: 4e28ea0a80961cd469af02c4e2ebc359
+  - enabled: 1
+    path: Assets/Scenes/1StartingScene.unity
+    guid: 9594b057d4794c34bb88c90ee00c1379
+  - enabled: 1
+    path: Assets/Scenes/2SettingsMenu.unity
+    guid: ad19ba8ff64480b45aae6f03d06a647c
+  - enabled: 1
+    path: Assets/Scenes/3CreditsMenu.unity
+    guid: 90c28246cef0ac341a3eb59e8ad3ff78
+  - enabled: 1
+    path: Assets/Scenes/4HighScoreMenu.unity
+    guid: aa1df95ae6db5d44a9b8ca00ae6c144a
+  - enabled: 1
+    path: Assets/Scenes/FireScene.unity
+    guid: b08fcd5d0906a954e8a1d5475b42adf4
+  - enabled: 1
+    path: Assets/Scenes/GrassScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/IceScene.unity
+    guid: b21d5772301c45e4481091077eba7015
+  - enabled: 1
+    path: Assets/Scenes/VictoryScene.unity
+    guid: 4d321ed9aed8759418bc09bedef6a57f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

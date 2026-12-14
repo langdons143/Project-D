@@ -1,7 +1,6 @@
 // Sarah Hannah Langdon
 // 2026-04-10
 // Advanced Unity Programming
-// https://www.youtube.com/watch?v=YOaYQrN1oYQ
 
 using UnityEngine;
 using UnityEngine.Audio;

@@ -1,3 +1,9 @@
+// Sarah Hannah Langdon
+// 2026-29-11
+// Advanced Unity Programming
+// https://www.youtube.com/watch?v=F20Sr5FlUlE
+// THROWING Grenades, Knives and Other Objects - Unity Tutorial
+
 using UnityEngine;
 
 public class ThrowingTutorial : MonoBehaviour

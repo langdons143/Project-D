@@ -3,65 +3,43 @@
 // Advanced Unity Programming
 // https://www.youtube.com/watch?v=ES2jPGnWQoU
 
-using System.Collections;
-using System.Collections.Generic;
+
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class CoinScore : MonoBehaviour
 {
-    AudioManager audioManager;
+    public int coinValue = 10;
 
-    private void Awake()
-    {
-        GameObject audioObject = GameObject.FindGameObjectWithTag("Audio");
-        if (audioObject != null)
-        {
-            audioManager = audioObject.GetComponent<AudioManager>();
-        }
-    }
-    private static int coinPointsCollected;
+    private bool collected;
 
     private void OnTriggerEnter(Collider other)
     {
-        Debug.Log("Something touched the coin: " + other.gameObject.name);
+        if (collected) return;
 
-        if (other.CompareTag("Player"))
+        PlayerHealth player =
+            other.GetComponentInParent<PlayerHealth>();
+
+        if (player != null && ScoreManager.sManager != null)
         {
-            Debug.Log("Player collected coin!");
+            collected = true;
 
-            ScoreManager.sManager.IncreaseScore(10);
-            coinPointsCollected += 10;
+            // Gives the player points
+            ScoreManager.sManager.IncreaseScore(coinValue);
 
-            if (audioManager != null)
+            // Plays the pickup sound
+            if (AudioManager.instance != null)
             {
-                audioManager.PlaySFX(audioManager.Pickup);
+                AudioManager.instance.PlaySFX(
+                    AudioManager.instance.Pickup);
             }
 
-            Debug.Log("Destroying coin: " + gameObject.name);
-
+            // Removes the coin
             Destroy(gameObject);
-
-            CheckWinCondition();
         }
     }
 
-    // 50 Score = Win Event
-    private void CheckWinCondition()
-    {
-        if (coinPointsCollected >= 100)
-        {
-            // Trigger win event here
-            Debug.Log("You Win!");
-            audioManager.PlaySFX(audioManager.onWin);
-            SceneManager.LoadScene(4);
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
-
-        }
-    }
+    // Kept for compatibility with the old MazeGenerator
     public static void ResetCoins()
     {
-        coinPointsCollected = 0;
     }
 }

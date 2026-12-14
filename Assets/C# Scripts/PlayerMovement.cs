@@ -109,7 +109,7 @@ public class PlayerMovement : MonoBehaviour
             grounded ? Color.green : Color.red
         );
         // Debug Log to Check where its detecting the ground
-        Debug.Log(transform.position);
+        //Debug.Log(transform.position);
 
         MyInput();
         StateHandler();
@@ -125,7 +125,7 @@ public class PlayerMovement : MonoBehaviour
             rb.linearDamping = 0f;
         }
 
-        Debug.Log("Grounded: " + grounded + " | Ready to Jump: " + readyToJump);
+        //Debug.Log("Grounded: " + grounded + " | Ready to Jump: " + readyToJump);
 
     }
 

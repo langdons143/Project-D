@@ -14,6 +14,10 @@ public class MainMenu : MonoBehaviour
     public void PlayGame()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        if (RandomLevelManager.instance != null)
+        {
+            RandomLevelManager.instance.ResetLevels();
+        }
     }
 
     AudioManager audioManager;
@@ -48,6 +52,12 @@ public class MainMenu : MonoBehaviour
     public void LoadMainMenu()
     {
         SceneManager.LoadScene(0);
+        audioManager.PlaySFX(audioManager.buttonClick);
+    }
+
+    public void ViewHighScores()
+    {
+        SceneManager.LoadScene(4);
         audioManager.PlaySFX(audioManager.buttonClick);
     }
 }

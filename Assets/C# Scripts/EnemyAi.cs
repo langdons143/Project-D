@@ -33,7 +33,7 @@ public class EnemyAi : MonoBehaviour
 
     private void Awake()
     {
-        GameObject playerObject = GameObject.Find("PlayerObj");
+        GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
 
         if (playerObject != null)
         {
@@ -42,11 +42,11 @@ public class EnemyAi : MonoBehaviour
 
         agent = GetComponent<NavMeshAgent>();
 
-        GameObject audioObject = GameObject.FindGameObjectWithTag("Audio");
+        /*GameObject audioObject = GameObject.FindGameObjectWithTag("Audio");
         if (audioObject != null)
         {
             audioManager = audioObject.GetComponent<AudioManager>();
-        }
+        }*/
     }
 
     private void Update()
